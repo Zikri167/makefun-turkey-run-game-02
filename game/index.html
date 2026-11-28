@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Gobble Dash — The Great Turkey Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #40260f;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  #wrap {
+    position: relative;
+    width: 1280px;
+    max-width: 100vw;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    max-width: 100vw;
+    height: auto;
+    background: #f7b733;
+    cursor: pointer;
+  }
+  #game-state {
+    color: #fff6e0;
+    font-size: 13px;
+    padding: 6px 10px;
+    opacity: 0.8;
+  }
+  #help {
+    color: #fff6e0;
+    font-size: 14px;
+    padding: 0 10px 12px;
+    opacity: 0.8;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<div id="game-state">title</div>
+<div id="help">Gobble Dash — SPACE jump &middot; DOWN slide &middot; H hide in haystacks &middot; SHIFT dash &middot; P pause &middot; M mute &middot; R restart</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
